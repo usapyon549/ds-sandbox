@@ -76,3 +76,7 @@ OSMnxとNetworkXを用いた徒歩の到達圏分析の試行
 RadioMLデータセットを用いた、CNN-LSTMによる変調方式の分類と、SNRごとの分類性能の比較。   
 [リンク](projects/016-modulation-classification-with-CNN-LSTM/README.md)
 
+### **017-causal-inference-with-DoWhy**
+DoWhyを用いて、因果推論の基本的なワークフローを試した実験。   
+[リンク](projects/017-causal-inference-with-DoWhy/README.md)
+
